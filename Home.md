@@ -1,1 +1,1 @@
-Welcome to the thinkful-quize wiki!
+This repo is a educational work in progress
