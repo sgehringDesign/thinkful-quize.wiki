@@ -1,1 +1,3 @@
-This repo is a educational work in progress
+This repo is a educational work in progress...
+
+* scc
