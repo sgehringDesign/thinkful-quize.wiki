@@ -6,7 +6,7 @@ ___
 
 I am recreating these objects...  But I am loading JSON data...  Why recreate these objects seems overkill? Should I just iterate the JSON data and attach the methods needed? 
 
-####Possible Answer: 
+######Possible Answer: 
 
 I would need to check the data to ensure it is valid? It seems safe to not 100% trust the data returned?
 
