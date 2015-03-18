@@ -1,3 +1,3 @@
 This repo is a educational work in progress...
 
-* [Thoughts, Questions, Notes](https://github.com/) - This page is me trying to keep my head straight while learning and exploring new things =o)
+* [Thoughts, Questions, Notes](https://github.com/sgehringDesign/thinkful-quize/wiki/Thoughts,-Questions,-Notes) - This page is me trying to keep my head straight while learning and exploring new things =o)
