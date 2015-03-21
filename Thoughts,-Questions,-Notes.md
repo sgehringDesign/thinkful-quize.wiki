@@ -12,7 +12,6 @@ __Possible Answer:__  I would need to check the data to ensure it is valid? It s
 
 ___
 
-___
 
 ###3/21/2015 
 
